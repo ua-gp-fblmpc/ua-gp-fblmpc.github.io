@@ -105,3 +105,5 @@ figure.narrow { max-width: 640px; margin: 28px auto; }
 .figgrid figure { margin: 0; }
 tr.sep td { border-top: 2px solid #bbb; }
 .title { text-wrap: balance; }
+
+.bib { background: var(--band); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; margin: 0; overflow-x: auto; font: 14px/1.6 Consolas, Menlo, monospace; }
